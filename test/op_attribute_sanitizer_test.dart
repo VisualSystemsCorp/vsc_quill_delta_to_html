@@ -109,7 +109,7 @@ void main() {
         ..color = '#12345H'
         ..background = '#333'
         ..font = 'times new roman'
-        ..size = 'x.large'
+        ..size = 'x large'
         ..link = 'http://<'
         ..list = ListType.ordered
         ..indent = 40
